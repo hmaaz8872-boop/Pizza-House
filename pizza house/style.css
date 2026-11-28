@@ -1,0 +1,420 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+nav {
+    width: 100%;
+    background-color: #211512;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 40px;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+
+.logo h1 {
+    color: #fff;
+    font-size: 28px;
+}
+
+.logo h1 span,
+.footer-logo span {
+    color: #f5a623;
+}
+
+.links a {
+    color: #fff;
+    text-decoration: none;
+    text-transform: capitalize;
+    font-size: 16px;
+    margin: 0 14px;
+}
+
+.links a:hover {
+    color: #f5a623;
+}
+
+.btn button,
+.main button {
+    background-color: #c0392b;
+    color: #fff;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn button:hover,
+.main button:hover {
+    background-color: #a93226;
+}
+
+.main {
+    width: 100%;
+    min-height: 450px;
+    padding: 50px 20px;
+    background-image: url("images/banner.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.main h1 {
+    color: #fff;
+    font-size: 50px;
+}
+
+.main h1 span {
+    color: #f5a623;
+}
+
+.main p {
+    color: #fff;
+    font-size: 20px;
+    line-height: 1.5;
+    margin-top: 20px;
+}
+
+.main button {
+    margin-top: 25px;
+}
+
+.items {
+    padding: 35px 20px;
+}
+
+.items h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.first,
+.second,
+.third,
+.last {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 20px 0;
+}
+
+.card-1,
+.card-2,
+.card-3,
+.card-4,
+.card-5,
+.card-6,
+.card-7,
+.card-8,
+.card-9,
+.card-10 {
+    width: 250px;
+    border: 2px solid #211512;
+    border-radius: 8px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.card-1 img,
+.card-2 img,
+.card-3 img,
+.card-4 img,
+.card-5 img,
+.card-6 img,
+.card-7 img,
+.card-8 img,
+.card-9 img,
+.card-10 img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+}
+
+.card-1 h3,
+.card-2 h3,
+.card-3 h3,
+.card-4 h3,
+.card-5 h3,
+.card-6 h3,
+.card-7 h3,
+.card-8 h3,
+.card-9 h3,
+.card-10 h3 {
+    padding: 8px;
+}
+
+.card-1 h3 span,
+.card-2 h3 span,
+.card-3 h3 span,
+.card-4 h3 span,
+.card-5 h3 span,
+.card-6 h3 span,
+.card-7 h3 span,
+.card-8 h3 span,
+.card-9 h3 span,
+.card-10 h3 span {
+    color: #c0392b;
+}
+
+.card-1 button,
+.card-2 button,
+.card-3 button,
+.card-4 button,
+.card-5 button,
+.card-6 button,
+.card-7 button,
+.card-8 button,
+.card-9 button,
+.card-10 button {
+    padding: 8px 16px;
+    margin: 5px 0 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #f5a623;
+    cursor: pointer;
+}
+
+.card-1 button:hover,
+.card-2 button:hover,
+.card-3 button:hover,
+.card-4 button:hover,
+.card-5 button:hover,
+.card-6 button:hover,
+.card-7 button:hover,
+.card-8 button:hover,
+.card-9 button:hover,
+.card-10 button:hover {
+    background-color: #a93226;
+    color: #fff;
+}
+
+.about {
+    width: 100%;
+    min-height: 235px;
+    background-color: #fff3d9;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 25px;
+    padding: 25px 40px;
+}
+
+.about-image img {
+    display: block;
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+}
+
+.about-content {
+    width: 450px;
+    max-width: 100%;
+}
+
+.about-content h2 {
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.about-content p {
+    font-size: 18px;
+    line-height: 27px;
+    color: #333;
+}
+
+.about-btn {
+    display: inline-block;
+    background-color: #ffca28;
+    color: #111;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+.about-btn:hover {
+    background-color: #ffb300;
+}
+
+.about-text {
+    text-align: center;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    font-style: italic;
+    color: #222;
+}
+
+.about-text h1 {
+    font-size: 45px;
+    color: #e92828;
+    font-style: italic;
+}
+
+.footer {
+    width: 100%;
+    min-height: 90px;
+    background-color: #171717;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px 50px;
+}
+
+.footer-logo {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.footer-copyright p {
+    color: #fff;
+    font-size: 16px;
+}
+
+.footer-social {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-social h3 {
+    color: #fff;
+    font-size: 18px;
+}
+
+.footer-social a {
+    width: 30px;
+    height: 30px;
+    background-color: #fff;
+    color: #171717;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+    }
+
+    .links {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .links a {
+        margin: 0 5px;
+    }
+
+    .first,
+    .second,
+    .third,
+    .last {
+        gap: 15px;
+    }
+
+    .card-1,
+    .card-2,
+    .card-3,
+    .card-4,
+    .card-5,
+    .card-6,
+    .card-7,
+    .card-8,
+    .card-9,
+    .card-10 {
+        width: calc(50% - 10px);
+    }
+
+    .about {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+        padding: 25px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .main {
+        min-height: 380px;
+    }
+
+    .main h1 {
+        font-size: 34px;
+    }
+
+    .main p {
+        font-size: 16px;
+    }
+
+    .items {
+        padding: 25px 15px;
+    }
+
+    .items h1 {
+        font-size: 32px;
+    }
+
+    .card-1,
+    .card-2,
+    .card-3,
+    .card-4,
+    .card-5,
+    .card-6,
+    .card-7,
+    .card-8,
+    .card-9,
+    .card-10 {
+        width: 100%;
+    }
+
+    .about-content h2,
+    .about-text h2 {
+        font-size: 30px;
+    }
+
+    .about-text h1 {
+        font-size: 36px;
+    }
+
+    .footer-logo {
+        font-size: 24px;
+    }
+}
